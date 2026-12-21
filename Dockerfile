@@ -1,5 +1,5 @@
 # 1. Base stage
-FROM node:20-alpine AS base
+FROM node:24-alpine AS base
 
 # 2. Dependencies stage
 FROM base AS deps
